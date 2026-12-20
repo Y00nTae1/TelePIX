@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "numpy": "1.26.4",
+  "bit_generator": "PCG64",
+  "streams": {"placement": 0, "variant": 1, "goal": 2},
+  "seed_start": {"pilot": 310000, "train": 320000, "val": 330000, "test": 340000},
+  "grid": {"x_mm": [450, 650], "y_mm": [-120, 120], "yaw_tenth_deg": [-150, 150]},
+  "blocks": {
+    "pilot-first":   {"split": "pilot", "offset": 0, "variants": [5, 3, 2], "odd_extra_goal": [0, 1, null]},
+    "initial50":     {"split": "train", "offset": 0, "variants": [25, 13, 12], "odd_extra_goal": [0, 1, null]},
+    "main-rest150":  {"split": "train", "offset": 50, "variants": [75, 37, 38], "odd_extra_goal": [1, 0, null]},
+    "val50":         {"split": "val", "offset": 0, "variants": [25, 12, 13], "odd_extra_goal": [0, null, 1]},
+    "test-reserved": {"split": "test", "offset": 0, "variants": [50, 25, 25], "odd_extra_goal": [null, 0, 1]}
+  },
+  "prior_xy_mm": [[450, -120], [450, 120], [550, 0], [560, 30], [570, -50], [600, 40], [650, -120], [650, 120]],
+  "prior_seeds": [22001, 22002, 22003, 22004, 22005, 22006, 22007, 22008, 423567, 729131]
+}

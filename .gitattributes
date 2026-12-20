@@ -1,0 +1,10 @@
+# The offline verifier compares the original bytes in TelePIX/detail/inventory.json.
+/TelePIX/** -text
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/README.md text eol=lf
+*.pdf binary
+*.mp4 binary
+*.woff2 binary
+*.png binary
+*.jpg binary

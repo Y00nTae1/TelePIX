@@ -1,0 +1,16 @@
+{
+ "T08": {
+  "status": "PUBLISHED",
+  "logit": -4.068930149078369,
+  "score": 0.016808317974209785,
+  "defect": false,
+  "truth": "0"
+ },
+ "D07": {
+  "status": "PUBLISHED",
+  "logit": -5.6205973625183105,
+  "score": 0.0036094016395509243,
+  "defect": false,
+  "truth": "0"
+ }
+}

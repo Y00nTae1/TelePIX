@@ -1,0 +1,11 @@
+{
+  "x": [0.45, 0.65],
+  "y": [-0.12, 0.12],
+  "yaw_deg": [-15, 15],
+  "mass": 0.1,
+  "friction": 0.6,
+  "inspect_target": [0.63458, 0.03885, 0.220],
+  "camera_distance": 0.30,
+  "inspect_fovy": 35,
+  "work_fovy": 55
+}

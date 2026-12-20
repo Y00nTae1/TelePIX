@@ -1,0 +1,5 @@
+# Windows CPython 3.11. Install the CUDA pair before LeRobot.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+lerobot==0.4.4

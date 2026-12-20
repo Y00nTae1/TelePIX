@@ -1,0 +1,218 @@
+{
+ "T00": {
+  "group": "Train",
+  "index": 0,
+  "seed": 320000,
+  "variant": 0,
+  "x": 0.482,
+  "y": 0.016,
+  "yaw": 8.4
+ },
+ "T01": {
+  "group": "Train",
+  "index": 1,
+  "seed": 320001,
+  "variant": 1,
+  "x": 0.625,
+  "y": 0.007,
+  "yaw": -3.9
+ },
+ "T02": {
+  "group": "Train",
+  "index": 2,
+  "seed": 320002,
+  "variant": 1,
+  "x": 0.511,
+  "y": -0.116,
+  "yaw": -8.7
+ },
+ "T03": {
+  "group": "Train",
+  "index": 3,
+  "seed": 320003,
+  "variant": 2,
+  "x": 0.454,
+  "y": 0.083,
+  "yaw": -9.1
+ },
+ "T04": {
+  "group": "Train",
+  "index": 4,
+  "seed": 320004,
+  "variant": 1,
+  "x": 0.451,
+  "y": 0.092,
+  "yaw": -14.6
+ },
+ "T05": {
+  "group": "Train",
+  "index": 5,
+  "seed": 320005,
+  "variant": 0,
+  "x": 0.505,
+  "y": 0.065,
+  "yaw": -11.1
+ },
+ "T06": {
+  "group": "Train",
+  "index": 6,
+  "seed": 320006,
+  "variant": 0,
+  "x": 0.48,
+  "y": -0.079,
+  "yaw": 13.2
+ },
+ "T07": {
+  "group": "Train",
+  "index": 7,
+  "seed": 320007,
+  "variant": 0,
+  "x": 0.451,
+  "y": -0.029,
+  "yaw": -12.9
+ },
+ "T08": {
+  "group": "Train",
+  "index": 8,
+  "seed": 320008,
+  "variant": 0,
+  "x": 0.524,
+  "y": -0.07,
+  "yaw": 9.4
+ },
+ "T09": {
+  "group": "Train",
+  "index": 9,
+  "seed": 320009,
+  "variant": 0,
+  "x": 0.566,
+  "y": 0.024,
+  "yaw": 6.5
+ },
+ "T10": {
+  "group": "Train",
+  "index": 10,
+  "seed": 320010,
+  "variant": 0,
+  "x": 0.55,
+  "y": 0.086,
+  "yaw": -9.0
+ },
+ "T11": {
+  "group": "Train",
+  "index": 11,
+  "seed": 320011,
+  "variant": 1,
+  "x": 0.622,
+  "y": 0.099,
+  "yaw": 3.8
+ },
+ "D00": {
+  "group": "DEV",
+  "index": 0,
+  "seed": 330000,
+  "variant": 2,
+  "x": 0.578,
+  "y": -0.067,
+  "yaw": 2.4
+ },
+ "D01": {
+  "group": "DEV",
+  "index": 1,
+  "seed": 330001,
+  "variant": 0,
+  "x": 0.613,
+  "y": -0.018,
+  "yaw": -1.7
+ },
+ "D02": {
+  "group": "DEV",
+  "index": 2,
+  "seed": 330002,
+  "variant": 1,
+  "x": 0.584,
+  "y": 0.081,
+  "yaw": 8.8
+ },
+ "D03": {
+  "group": "DEV",
+  "index": 3,
+  "seed": 330003,
+  "variant": 0,
+  "x": 0.618,
+  "y": 0.113,
+  "yaw": -5.2
+ },
+ "D04": {
+  "group": "DEV",
+  "index": 4,
+  "seed": 330004,
+  "variant": 0,
+  "x": 0.612,
+  "y": -0.095,
+  "yaw": 5.6
+ },
+ "D05": {
+  "group": "DEV",
+  "index": 5,
+  "seed": 330005,
+  "variant": 2,
+  "x": 0.54,
+  "y": -0.035,
+  "yaw": -11.9
+ },
+ "D06": {
+  "group": "DEV",
+  "index": 6,
+  "seed": 330006,
+  "variant": 0,
+  "x": 0.453,
+  "y": 0.046,
+  "yaw": -4.5
+ },
+ "D07": {
+  "group": "DEV",
+  "index": 7,
+  "seed": 330007,
+  "variant": 0,
+  "x": 0.471,
+  "y": 0.086,
+  "yaw": 7.4
+ },
+ "D08": {
+  "group": "DEV",
+  "index": 8,
+  "seed": 330008,
+  "variant": 0,
+  "x": 0.499,
+  "y": 0.038,
+  "yaw": 1.0
+ },
+ "D09": {
+  "group": "DEV",
+  "index": 9,
+  "seed": 330009,
+  "variant": 1,
+  "x": 0.566,
+  "y": 0.057,
+  "yaw": -4.7
+ },
+ "D10": {
+  "group": "DEV",
+  "index": 10,
+  "seed": 330010,
+  "variant": 0,
+  "x": 0.631,
+  "y": -0.08,
+  "yaw": 7.7
+ },
+ "D11": {
+  "group": "DEV",
+  "index": 11,
+  "seed": 330011,
+  "variant": 1,
+  "x": 0.569,
+  "y": 0.016,
+  "yaw": 0.0
+ }
+}

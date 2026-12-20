@@ -1,0 +1,32 @@
+{
+ "checks": {
+  "parent": true,
+  "step": true,
+  "proof": true,
+  "lr": true,
+  "scheduler": true,
+  "optimizer": true,
+  "rng": true,
+  "model": true,
+  "gpu": true
+ },
+ "permutation_hash": "a378f8b594c77832ddbe399434e22463739095bbeb0118daaa6a985f848f448f",
+ "steps": 9378,
+ "first_batch": true,
+ "mean": [
+  0.13561526808470709,
+  0.1341225394648289,
+  0.02118249176020241,
+  0.02131704301189009,
+  2.9352452641014963,
+  0.0049071974850411265
+ ],
+ "keys": [
+  "seconds_A",
+  "seconds_B",
+  "loss_A",
+  "base_B",
+  "fk_mm_B",
+  "weighted_B"
+ ]
+}
